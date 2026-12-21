@@ -1,0 +1,4 @@
+make: Entering directory '/Work/Projects/Arcade-NintendoVsPC_MiSTer/verilator/fstest/obj'
+g++  -I.  -MMD -I/usr/local/share/verilator/include -I/usr/local/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow      -std=gnu++14 -Os -c -o tb_fs.o ../tb_fs.cpp
+g++    tb_fs.o verilated.o Vtb_fs__ALL.a      -o tb_fs
+make: Leaving directory '/Work/Projects/Arcade-NintendoVsPC_MiSTer/verilator/fstest/obj'

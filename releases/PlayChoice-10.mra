@@ -1,0 +1,426 @@
+<misterromdescription>
+    <name>PlayChoice-10</name>
+    <region>World</region>
+    <homebrew>no</homebrew>
+    <bootleg>no</bootleg>
+    <version></version>
+    <alternative></alternative>
+    <platform></platform>
+    <series>PlayChoice-10</series>
+    <year>1986</year>
+    <manufacturer>Nintendo</manufacturer>
+    <category>Compilation</category>
+
+    <setname>pc10choice</setname>
+    <parent>pc10choice</parent>
+    <mameversion>0289</mameversion>
+    <rbf>NintendoPC</rbf>
+    <about></about>
+
+    <resolution>15kHz</resolution>
+    <rotation>horizontal</rotation>
+    <flip>yes</flip>
+
+    <players>2 (alternating)</players>
+    <joystick>8-way</joystick>
+    <special_controls></special_controls>
+    <num_buttons>3</num_buttons>
+    <buttons names="A,B,Game Select,Start,Coin,Channel Select,Enter,Pause,-,-,-,Service" default="A,B,X,Y,R,Select,Start,L"/>
+
+    <switches default="40,3F">
+        <dip name="Units of time (coin A/coin B)" bits="0,5" ids="300/0,300/100,300/200,300/300,300/400,300/500,300/600,300/700,300/800,300/900,150/0,150/200,150/400,150/500,150/600,150/800,300/1000,300/1100,300/1200,300/1300,300/1400,300/1500,300/1600,300/1700,300/1800,300/1900,150/1000,150/1200,150/1400,150/1500,150/1600,150/1800,300/2000,300/2100,300/2200,300/2300,300/2400,300/2500,300/2600,300/2700,300/2800,300/2900,150/2000,150/2200,150/2400,150/2500,150/2600,150/2800,300/3000,300/3100,300/3200,300/3300,300/3400,300/3500,300/3600,300/3700,300/3800,300/3900,150/3000,150/3200,150/3400,150/3500,150/3600,150/3800" values="0,1,2,3,4,5,6,7,8,9,10,11,12,15,13,14,16,17,18,19,20,21,22,23,24,25,26,27,28,31,29,30,32,33,34,35,36,37,38,39,40,41,42,43,44,47,45,46,48,49,50,51,52,53,54,55,56,57,58,59,60,63,61,62"/>
+        <dip name="Demo Sounds" bits="6" ids="Off,On"/>
+        <dip name="Service Mode" bits="7" ids="Off,On"/>
+        <dip name="Coin Mode" bits="14" ids="Mode 1,Mode 2"/>
+        <dip name="Timer speed" bits="8,13" ids="60 units per second,30 units per second,20 units per second,15 units per second,10 units per second,6 units per second,5 units per second,4 units per second,3 units per second,2 units per second,1 unit per second,1 unit every 4 seconds" values="5,6,7,8,10,14,16,19,24,34,63,0"/>
+        <dip name="Free Play" bits="15" ids="Off,On"/>
+    </switches>
+
+    <!-- Index 1: Config -->
+    <rom index="1">
+        <part>
+            01 00 00 10 00 00 00 40 3F FF 80 80 80 00 01 80
+            16 16 16 00 00 12 16 11 06 05 14 13 01 02 03 04
+            0E 0D 00 00 09 0A 0B 0C 00 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00 07 00 00 00 00 00 00 00
+            00 00 04 00 C0 00 00 00 05 00 60 00 00 00 06 00
+            03 00 00 03 06 C0 00 00 36 01 28 2A 0D 1F 17 09
+            16 18 2F 0C 01 00 00 10 06 00 80 00 00 90 06 00
+            20 00 00 B0 06 00 D0 06 01 00 00 E0 06 00 80 00
+            00 60 07 00 20 00 00 80 07 00 A0 07 01 00 00 B0
+            07 00 80 00 00 30 08 00 20 00 00 50 08 00 70 08
+            08 01 00 80 08 00 00 02 00 80 0A 00 00 02 00 80
+            0C 00 A0 0C 08 00 00 B0 0C 00 00 04 00 B0 10 00
+            00 02 00 B0 12 00 D0 12 0C 00 00 E0 12 00 00 02
+            FF FF FF 00 00 00 00 E0 14 00 00 15 04 00 00 10
+            15 00 00 02 FF FF FF 00 00 00 00 10 17 00 30 17
+            08 00 00 40 17 00 00 02 00 40 19 00 00 02 00 40
+            1B 00 60 1B 04 00 00 70 1B 00 00 02 FF FF FF 00
+            00 00 00 70 1D 00 90 1D 08 00 00 A0 1D 00 00 02
+            00 A0 1F 00 00 02 00 A0 21 00 C0 21 04 00 00 D0
+            21 00 00 02 FF FF FF 00 00 00 00 D0 23 00 F0 23
+            08 00 00 00 26 00 80 00 00 00 24 00 00 02 00 80
+            26 00 A0 26 02 00 00 B0 26 00 80 00 00 30 27 00
+            20 00 00 50 27 00 70 27 00 00 00 80 27 00 80 00
+            00 00 28 00 20 00 00 20 28 00 40 28 0A 01 00 50
+            28 00 00 02 00 50 2A 00 00 01 00 50 2B 00 70 2B
+            01 00 00 80 2B 00 80 00 00 00 2C 00 20 00 00 20
+            2C 00 40 2C 03 00 00 50 2C 00 80 00 00 D0 2C 00
+            80 00 00 50 2D 00 70 2D 02 00 00 80 2D 00 80 00
+            00 00 2E 00 20 00 00 20 2E 00 40 2E 00 00 00 50
+            2E 00 80 00 00 D0 2E 00 20 00 00 F0 2E 00 10 2F
+            01 00 00 20 2F 00 80 00 00 A0 2F 00 20 00 00 C0
+            2F 00 E0 2F 0D 01 00 F0 2F 00 00 04 FF FF FF 00
+            00 00 00 F0 33 00 10 34 09 01 00 20 34 00 00 04
+            00 20 38 00 00 02 00 20 3A 00 40 3A 06 01 00 50
+            3A 00 00 02 FF FF FF 00 00 00 00 50 3C 00 70 3C
+            08 00 00 80 3C 00 00 02 00 80 3E 00 00 02 00 80
+            40 00 A0 40 09 01 00 B0 40 00 00 02 00 B0 42 00
+            00 02 00 B0 44 00 D0 44 09 01 00 E0 44 00 00 02
+            00 E0 46 00 00 02 00 E0 48 00 00 49 09 01 00 10
+            49 00 00 02 00 10 4B 00 00 02 00 10 4D 00 30 4D
+            0B 00 00 40 4D 00 00 02 00 40 4F 00 00 01 00 40
+            50 00 60 50 09 01 00 70 50 00 00 02 00 70 52 00
+            00 02 00 70 54 00 90 54 04 00 00 A0 54 00 00 02
+            FF FF FF 00 00 00 00 A0 56 00 C0 56 07 01 00 D0
+            56 00 00 02 00 D0 58 00 00 02 00 D0 5A 00 F0 5A
+            08 00 00 00 5D 00 80 00 00 00 5B 00 00 02 00 80
+            5D 00 A0 5D 06 00 00 B0 5D 00 00 02 FF FF FF 00
+            00 00 00 B0 5F 00 D0 5F 0A 01 00 E0 5F 00 00 01
+            00 E0 60 00 00 01 00 E0 61 00 00 62 09 01 00 10
+            62 00 00 02 00 10 64 00 00 02 00 10 66 00 30 66
+            04 00 00 40 66 00 00 02 FF FF FF 00 00 00 00 40
+            68 00 60 68 04 00 00 70 68 00 00 02 FF FF FF 00
+            00 00 00 70 6A 00 90 6A 0C 00 00 A0 6A 00 00 04
+            FF FF FF 00 00 00 00 A0 6E 00 C0 6E 09 01 00 D0
+            6E 00 00 02 00 D0 70 00 00 02 00 D0 72 00 F0 72
+            00 00 00 00 73 00 80 00 00 80 73 00 20 00 00 A0
+            73 00 C0 73 09 01 00 D0 73 00 00 02 00 D0 75 00
+            00 02 00 D0 77 00 F0 77 09 01 00 00 78 00 00 04
+            00 00 7C 00 00 02 00 00 7E 00 20 7E 08 00 00 30
+            7E 00 00 02 00 30 80 00 00 02 00 30 82 00 50 82
+            01 00 00 60 82 00 80 00 00 E0 82 00 20 00 00 00
+            83 00 20 83 05 00 00 30 83 00 80 00 00 B0 83 00
+            40 00 00 F0 83 00 10 84 09 01 00 20 84 00 00 02
+            00 20 86 00 00 02 00 20 88 00 40 88 08 00 00 50
+            88 00 00 02 00 50 8A 00 00 02 00 50 8C 00 70 8C
+            09 01 00 80 8C 00 00 04 00 80 90 00 00 04 00 80
+            94 00 A0 94 03 00 00 B0 94 00 80 00 00 30 95 00
+            80 00 00 B0 95 00 D0 95 04 00 00 E0 95 00 00 02
+            FF FF FF 00 00 00 00 E0 97 00 00 98 08 00 00 10
+            98 00 00 02 00 10 9A 00 00 02 00 10 9C 00 30 9C
+            00 00 00 40 9C 00 80 00 00 C0 9C 00 20 00 00 E0
+            9C 00 00 9D 02 00 00 10 9D 00 80 00 00 90 9D 00
+            20 00 00 B0 9D 00 D0 9D 08 00 00 E0 9D 00 00 02
+            00 E0 9F 00 00 02 00 E0 A1 00 00 A2
+        </part>
+    </rom>
+
+    <!-- Index 0: ROM -->
+    <rom index="0" md5="none" zip="playch10.zip">
+        <part repeat="0x40000">00</part>
+        <part zip="pc_1942.zip|playch10.zip" crc="d52fa07a" name="pch1-c__8t_e-2.8t" offset="0x0" length="0x4000"/>
+        <part zip="pc_1942.zip|playch10.zip" crc="503ee8b1" name="pck1-c.8t" offset="0x0" length="0x4000"/>
+        <part zip="pc_1942.zip|playch10.zip" crc="0be8ceb4" name="pck1-c_fix.8t" offset="0x0" length="0x4000"/>
+        <part repeat="0x4000">00</part>
+        <part zip="pc_1942.zip|playch10.zip" crc="9acffb30" name="pch1-c__8k.8k" offset="0x0" length="0x2000"/>
+        <part zip="pc_1942.zip|playch10.zip" crc="c1232eee" name="pch1-c__8m_e-1.8m" offset="0x0" length="0x2000"/>
+        <part zip="pc_1942.zip|playch10.zip" crc="30c15e23" name="pch1-c__8p_e-1.8p" offset="0x0" length="0x2000"/>
+        <part repeat="0xA000">00</part>
+        <part zip="pc_1942.zip|playch10.zip" crc="e5414ca3" name="pch1-c-6f.82s129an.6f" offset="0x0" length="0x100"/>
+        <part zip="pc_1942.zip|playch10.zip" crc="a2625c6e" name="pch1-c-6e.82s129an.6e" offset="0x0" length="0x100"/>
+        <part zip="pc_1942.zip|playch10.zip" crc="1213ebd4" name="pch1-c-6d.82s129an.6d" offset="0x0" length="0x100"/>
+        <part zip="pc_1942.zip|playch10.zip" crc="48de65dc" name="rp2c0x.pal" offset="0x0" length="0xC0"/>
+        <part repeat="0xC40">00</part>
+        <part zip="pc_1942.zip|playch10.zip" crc="c4e8c04a" name="u1" offset="0x0" length="0x8000"/>
+        <part zip="pc_1942.zip|playch10.zip" crc="03379b76" name="u2" offset="0x0" length="0x2000"/>
+        <part zip="pc_1942.zip|playch10.zip" crc="415b8807" name="u3" offset="0x0" length="0x2000"/>
+        <part zip="pc_1942.zip|playch10.zip" crc="29893c7f" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_bfght.zip|playch10.zip" crc="575ed2fe" name="bf-u1" offset="0x0" length="0x4000"/>
+        <part zip="pc_bfght.zip|playch10.zip" crc="575ed2fe" name="bf-u1" offset="0x0" length="0x4000"/>
+        <part zip="pc_bfght.zip|playch10.zip" crc="c642a1df" name="bf-u2" offset="0x0" length="0x2000"/>
+        <part zip="pc_bfght.zip|playch10.zip" crc="a9949544" name="bf-u3" offset="0x0" length="0x2000"/>
+        <part zip="pc_bfght.zip|playch10.zip" crc="be3c42fb" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_bball.zip|playch10.zip" crc="39d1fa03" name="ba-u1" offset="0x0" length="0x4000"/>
+        <part zip="pc_bball.zip|playch10.zip" crc="39d1fa03" name="ba-u1" offset="0x0" length="0x4000"/>
+        <part zip="pc_bball.zip|playch10.zip" crc="cde71b82" name="ba-u2" offset="0x0" length="0x2000"/>
+        <part zip="pc_bball.zip|playch10.zip" crc="06861a0d" name="ba-u3" offset="0x0" length="0x2000"/>
+        <part zip="pc_bball.zip|playch10.zip" crc="7940cfc4" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_bstar.zip|playch10.zip" crc="d007231a" name="b9-u4" offset="0x0" length="0x20000"/>
+        <part zip="pc_bstar.zip|playch10.zip" crc="ce149864" name="b9-u1" offset="0x0" length="0x20000"/>
+        <part zip="pc_bstar.zip|playch10.zip" crc="69f3fd7c" name="b9-u2" offset="0x0" length="0x2000"/>
+        <part zip="pc_bstar.zip|playch10.zip" crc="3e871350" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_bload.zip|playch10.zip" crc="14a77a61" name="u3" offset="0x0" length="0x20000"/>
+        <part zip="pc_bload.zip|playch10.zip" crc="f158f941" name="bases loaded 9a70 prg-h.u4" offset="0x0" length="0x20000"/>
+        <part zip="pc_bload.zip|playch10.zip" crc="02ff6ae9" name="u1" offset="0x0" length="0x20000"/>
+        <part zip="pc_bload.zip|playch10.zip" crc="43879cc5" name="new game 1.u2" offset="0x0" length="0x2000"/>
+        <part zip="pc_bload.zip|playch10.zip" crc="b69309ab" name="security.u6" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_cshwk.zip|playch10.zip" crc="a5e0208a" name="yw-u1" offset="0x0" length="0x20000"/>
+        <part zip="pc_cshwk.zip|playch10.zip" crc="9d988209" name="yw-u3" offset="0x0" length="0x2000"/>
+        <part zip="pc_cshwk.zip|playch10.zip" crc="eb1c794f" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_cvnia.zip|playch10.zip" crc="add4fc52" name="u1cv" offset="0x0" length="0x10000"/>
+        <part zip="pc_cvnia.zip|playch10.zip" crc="7885e567" name="u2cv" offset="0x0" length="0x10000"/>
+        <part zip="pc_cvnia.zip|playch10.zip" crc="a2d4245d" name="u4cv" offset="0x0" length="0x2000"/>
+        <part zip="pc_cvnia.zip|playch10.zip" crc="7da2f045" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_rrngr.zip|playch10.zip" crc="02931525" name="ru-u4" offset="0x0" length="0x20000"/>
+        <part zip="pc_rrngr.zip|playch10.zip" crc="218d4224" name="ru-u1" offset="0x0" length="0x20000"/>
+        <part zip="pc_rrngr.zip|playch10.zip" crc="2a4bfc4b" name="ru-u2" offset="0x0" length="0x2000"/>
+        <part zip="pc_rrngr.zip|playch10.zip" crc="1c2e1865" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_cntra.zip|playch10.zip" crc="9fcc91d4" name="u1ct" offset="0x0" length="0x10000"/>
+        <part zip="pc_cntra.zip|playch10.zip" crc="612ad51d" name="u2ct" offset="0x0" length="0x10000"/>
+        <part zip="pc_cntra.zip|playch10.zip" crc="431486cf" name="u4ct" offset="0x0" length="0x2000"/>
+        <part zip="pc_cntra.zip|playch10.zip" crc="8ab3977a" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_ddrgn.zip|playch10.zip" crc="05c97f64" name="wd-u4" offset="0x0" length="0x20000"/>
+        <part zip="pc_ddrgn.zip|playch10.zip" crc="5ebe0fd0" name="wd-u1" offset="0x0" length="0x20000"/>
+        <part zip="pc_ddrgn.zip|playch10.zip" crc="dfca1578" name="wd-u2" offset="0x0" length="0x2000"/>
+        <part zip="pc_ddrgn.zip|playch10.zip" crc="f9739d62" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_dbldr.zip|playch10.zip" crc="78e08e61" name="dw-u1" offset="0x0" length="0x10000"/>
+        <part zip="pc_dbldr.zip|playch10.zip" crc="ab554cde" name="dw-u2" offset="0x0" length="0x10000"/>
+        <part zip="pc_dbldr.zip|playch10.zip" crc="5006eef8" name="dw-u4" offset="0x0" length="0x2000"/>
+        <part zip="pc_dbldr.zip|playch10.zip" crc="9b5f4bd2" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_drmro.zip|playch10.zip" crc="064d4ab3" name="vu-u1" offset="0x0" length="0x8000"/>
+        <part zip="pc_drmro.zip|playch10.zip" crc="064d4ab3" name="vu-u1" offset="0x0" length="0x8000"/>
+        <part zip="pc_drmro.zip|playch10.zip" crc="064d4ab3" name="vu-u1" offset="0x0" length="0x8000"/>
+        <part zip="pc_drmro.zip|playch10.zip" crc="064d4ab3" name="vu-u1" offset="0x0" length="0x8000"/>
+        <part zip="pc_drmro.zip|playch10.zip" crc="cb02a930" name="vu-u4" offset="0x0" length="0x8000"/>
+        <part zip="pc_drmro.zip|playch10.zip" crc="4b7869ac" name="vu-u2" offset="0x0" length="0x2000"/>
+        <part zip="pc_drmro.zip|playch10.zip" crc="1b26e58c" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_duckh.zip|playch10.zip" crc="90ca616d" name="u1" offset="0x0" length="0x4000"/>
+        <part zip="pc_duckh.zip|playch10.zip" crc="90ca616d" name="u1" offset="0x0" length="0x4000"/>
+        <part zip="pc_duckh.zip|playch10.zip" crc="4e049e03" name="u2" offset="0x0" length="0x2000"/>
+        <part zip="pc_duckh.zip|playch10.zip" crc="2f9ec5c6" name="u3" offset="0x0" length="0x2000"/>
+        <part zip="pc_duckh.zip|playch10.zip" crc="8cd6aad6" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_ebike.zip|playch10.zip" crc="3a94fa0b" name="u1eb" offset="0x0" length="0x4000"/>
+        <part zip="pc_ebike.zip|playch10.zip" crc="3a94fa0b" name="u1eb" offset="0x0" length="0x4000"/>
+        <part zip="pc_ebike.zip|playch10.zip" crc="e5f72401" name="u2eb" offset="0x0" length="0x2000"/>
+        <part zip="pc_ebike.zip|playch10.zip" crc="8ff0e787" name="u3eb" offset="0x0" length="0x2000"/>
+        <part zip="pc_ebike.zip|playch10.zip" crc="a0263750" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_gntlt.zip|playch10.zip" crc="834d1924" name="nes-gl-0 prg" offset="0x0" length="0x20000"/>
+        <part zip="pc_gntlt.zip|playch10.zip" crc="26d819a2" name="nes-gl-0 chr" offset="0x0" length="0x10000"/>
+        <part zip="pc_gntlt.zip|playch10.zip" crc="57575b92" name="u3gl" offset="0x0" length="0x2000"/>
+        <part zip="pc_gntlt.zip|playch10.zip" crc="ba7f2e13" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_golf.zip|playch10.zip" crc="f9622bfa" name="gf-u1" offset="0x0" length="0x4000"/>
+        <part zip="pc_golf.zip|playch10.zip" crc="f9622bfa" name="gf-u1" offset="0x0" length="0x4000"/>
+        <part zip="pc_golf.zip|playch10.zip" crc="ff6fc790" name="gf-u2" offset="0x0" length="0x2000"/>
+        <part zip="pc_golf.zip|playch10.zip" crc="882dea87" name="gf-u3" offset="0x0" length="0x2000"/>
+        <part zip="pc_golf.zip|playch10.zip" crc="2cd98ef6" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_grdus.zip|playch10.zip" crc="aa96889c" name="gr-u2" offset="0x0" length="0x8000"/>
+        <part zip="pc_grdus.zip|playch10.zip" crc="de963bec" name="gr-u3" offset="0x0" length="0x8000"/>
+        <part zip="pc_grdus.zip|playch10.zip" crc="27d76160" name="gr-u4" offset="0x0" length="0x2000"/>
+        <part zip="pc_grdus.zip|playch10.zip" crc="b8d5bf8a" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_hgaly.zip|playch10.zip" crc="8963ae6e" name="ha-u1" offset="0x0" length="0x4000"/>
+        <part zip="pc_hgaly.zip|playch10.zip" crc="8963ae6e" name="ha-u1" offset="0x0" length="0x4000"/>
+        <part zip="pc_hgaly.zip|playch10.zip" crc="5df42fc4" name="ha-u2" offset="0x0" length="0x2000"/>
+        <part zip="pc_hgaly.zip|playch10.zip" crc="a2525180" name="ha-u3" offset="0x0" length="0x2000"/>
+        <part zip="pc_hgaly.zip|playch10.zip" crc="5ac61521" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_kngfu.zip|playch10.zip" crc="0516375e" name="sx-u1" offset="0x0" length="0x8000"/>
+        <part zip="pc_kngfu.zip|playch10.zip" crc="430b49a4" name="sx-u2" offset="0x0" length="0x2000"/>
+        <part zip="pc_kngfu.zip|playch10.zip" crc="ead71b7e" name="sx-u3" offset="0x0" length="0x2000"/>
+        <part zip="pc_kngfu.zip|playch10.zip" crc="a1687f01" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_mario.zip|playch10.zip" crc="75f6a9f3" name="ma-u1" offset="0x0" length="0x4000"/>
+        <part zip="pc_mario.zip|playch10.zip" crc="75f6a9f3" name="ma-u1" offset="0x0" length="0x4000"/>
+        <part zip="pc_mario.zip|playch10.zip" crc="10f77435" name="ma-u2" offset="0x0" length="0x2000"/>
+        <part zip="pc_mario.zip|playch10.zip" crc="a426c5c0" name="ma-u3" offset="0x0" length="0x2000"/>
+        <part zip="pc_mario.zip|playch10.zip" crc="79006635" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_moglf.zip|playch10.zip" crc="091a6a4c" name="ug-u4" offset="0x0" length="0x40000"/>
+        <part zip="pc_moglf.zip|playch10.zip" crc="e932fe2b" name="ug-u2" offset="0x0" length="0x2000"/>
+        <part zip="pc_moglf.zip|playch10.zip" crc="633766d5" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_mman3.zip|playch10.zip" crc="98a3263c" name="xu-u4" offset="0x0" length="0x20000"/>
+        <part zip="pc_mman3.zip|playch10.zip" crc="d365647a" name="xu-u5" offset="0x0" length="0x20000"/>
+        <part zip="pc_mman3.zip|playch10.zip" crc="4028916e" name="xu-u1" offset="0x0" length="0x20000"/>
+        <part zip="pc_mman3.zip|playch10.zip" crc="c3984e09" name="xu-u3" offset="0x0" length="0x2000"/>
+        <part zip="pc_mman3.zip|playch10.zip" crc="0fe6e900" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_mtoid.zip|playch10.zip" crc="4006ff10" name="mt-u1" offset="0x0" length="0x10000"/>
+        <part zip="pc_mtoid.zip|playch10.zip" crc="ace6bbd8" name="mt-u2" offset="0x0" length="0x10000"/>
+        <part zip="pc_mtoid.zip|playch10.zip" crc="3dc25049" name="mt-u5" offset="0x0" length="0x2000"/>
+        <part zip="pc_mtoid.zip|playch10.zip" crc="efab54c9" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_ngaid.zip|playch10.zip" crc="5f1e7b19" name="u4ng" offset="0x0" length="0x20000"/>
+        <part zip="pc_ngaid.zip|playch10.zip" crc="eccd2dcb" name="u1ng" offset="0x0" length="0x20000"/>
+        <part zip="pc_ngaid.zip|playch10.zip" crc="7505de96" name="u2ng" offset="0x0" length="0x2000"/>
+        <part zip="pc_ngaid.zip|playch10.zip" crc="ec5641d6" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_ngai2.zip|playch10.zip" crc="c43da8e2" name="nw-u5" offset="0x0" length="0x20000"/>
+        <part zip="pc_ngai2.zip|playch10.zip" crc="8e0c8bb0" name="nw-u1" offset="0x0" length="0x20000"/>
+        <part zip="pc_ngai2.zip|playch10.zip" crc="bc178cde" name="nw-u3" offset="0x0" length="0x2000"/>
+        <part zip="pc_ngai2.zip|playch10.zip" crc="682dffd1" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_ngai3.zip|playch10.zip" crc="f0c77dcb" name="u53n" offset="0x0" length="0x20000"/>
+        <part zip="pc_ngai3.zip|playch10.zip" crc="584bcf5d" name="u13n" offset="0x0" length="0x20000"/>
+        <part zip="pc_ngai3.zip|playch10.zip" crc="c7ba0f59" name="u33n" offset="0x0" length="0x2000"/>
+        <part zip="pc_ngai3.zip|playch10.zip" crc="13755943" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_wcup.zip|playch10.zip" crc="314ee295" name="xz-u5" offset="0x0" length="0x20000"/>
+        <part zip="pc_wcup.zip|playch10.zip" crc="92477d53" name="xz-u1" offset="0x0" length="0x20000"/>
+        <part zip="pc_wcup.zip|playch10.zip" crc="c26cb22f" name="xz-u3" offset="0x0" length="0x2000"/>
+        <part zip="pc_wcup.zip|playch10.zip" crc="e17e1d76" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_pinbt.zip|playch10.zip" crc="9f75b83b" name="io-u5" offset="0x0" length="0x20000"/>
+        <part zip="pc_pinbt.zip|playch10.zip" crc="9089fc24" name="io-u1" offset="0x0" length="0x10000"/>
+        <part zip="pc_pinbt.zip|playch10.zip" crc="15ba8a2e" name="io-u3" offset="0x0" length="0x2000"/>
+        <part zip="pc_pinbt.zip|playch10.zip" crc="ac75f323" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_pwbld.zip|playch10.zip" crc="faa957b1" name="7t-u5" offset="0x0" length="0x20000"/>
+        <part zip="pc_pwbld.zip|playch10.zip" crc="344be4a6" name="7t-u1" offset="0x0" length="0x20000"/>
+        <part zip="pc_pwbld.zip|playch10.zip" crc="edcc21c6" name="7t-u3" offset="0x0" length="0x2000"/>
+        <part zip="pc_pwbld.zip|playch10.zip" crc="31a05a48" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_pwrst.zip|playch10.zip" crc="6242c2ce" name="pw-u1" offset="0x0" length="0x8000"/>
+        <part zip="pc_pwrst.zip|playch10.zip" crc="6242c2ce" name="pw-u1" offset="0x0" length="0x8000"/>
+        <part zip="pc_pwrst.zip|playch10.zip" crc="ef6aa17c" name="pw-u2" offset="0x0" length="0x10000"/>
+        <part zip="pc_pwrst.zip|playch10.zip" crc="0f03d71b" name="pw-u4" offset="0x0" length="0x2000"/>
+        <part zip="pc_pwrst.zip|playch10.zip" crc="4c6b7983" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_miket.zip|playch10.zip" crc="dfd9a2ee" name="u1pt" offset="0x0" length="0x20000"/>
+        <part zip="pc_miket.zip|playch10.zip" crc="570b48ea" name="u3pt" offset="0x0" length="0x20000"/>
+        <part zip="pc_miket.zip|playch10.zip" crc="b434e567" name="u5pt" offset="0x0" length="0x2000"/>
+        <part zip="pc_miket.zip|playch10.zip" crc="60f7ea1d" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_rcpam.zip|playch10.zip" crc="83c90d47" name="pm-u1" offset="0x0" length="0x8000"/>
+        <part zip="pc_rcpam.zip|playch10.zip" crc="83c90d47" name="pm-u1" offset="0x0" length="0x8000"/>
+        <part zip="pc_rcpam.zip|playch10.zip" crc="83c90d47" name="pm-u1" offset="0x0" length="0x8000"/>
+        <part zip="pc_rcpam.zip|playch10.zip" crc="83c90d47" name="pm-u1" offset="0x0" length="0x8000"/>
+        <part zip="pc_rcpam.zip|playch10.zip" crc="82cfde25" name="pm-u4" offset="0x0" length="0x8000"/>
+        <part zip="pc_rcpam.zip|playch10.zip" crc="358c2de7" name="pm-u2" offset="0x0" length="0x2000"/>
+        <part zip="pc_rcpam.zip|playch10.zip" crc="d71d8085" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_radrc.zip|playch10.zip" crc="dce369a7" name="rc-u1" offset="0x0" length="0x10000"/>
+        <part zip="pc_radrc.zip|playch10.zip" crc="389a79b5" name="rc-u2" offset="0x0" length="0x10000"/>
+        <part zip="pc_radrc.zip|playch10.zip" crc="ae60fd08" name="rc-u5" offset="0x0" length="0x2000"/>
+        <part zip="pc_radrc.zip|playch10.zip" crc="17c880f9" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_radr2.zip|playch10.zip" crc="ab90e397" name="qr-u5" offset="0x0" length="0x10000"/>
+        <part zip="pc_radr2.zip|playch10.zip" crc="07df55d8" name="qr-u1" offset="0x0" length="0x10000"/>
+        <part zip="pc_radr2.zip|playch10.zip" crc="0c8fea63" name="qr-u3" offset="0x0" length="0x2000"/>
+        <part zip="pc_radr2.zip|playch10.zip" crc="40c4f294" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_rkats.zip|playch10.zip" crc="319ccfcc" name="7a-u5" offset="0x0" length="0x20000"/>
+        <part zip="pc_rkats.zip|playch10.zip" crc="487aa440" name="7a-u1" offset="0x0" length="0x20000"/>
+        <part zip="pc_rkats.zip|playch10.zip" crc="352b1e3c" name="7a-u3" offset="0x0" length="0x2000"/>
+        <part zip="pc_rkats.zip|playch10.zip" crc="56ab5bf9" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_rnatk.zip|playch10.zip" crc="5660b3a6" name="ra-u1" offset="0x0" length="0x10000"/>
+        <part zip="pc_rnatk.zip|playch10.zip" crc="2a1bca39" name="ra-u2" offset="0x0" length="0x10000"/>
+        <part zip="pc_rnatk.zip|playch10.zip" crc="ebab7f8c" name="ra-u4" offset="0x0" length="0x2000"/>
+        <part zip="pc_rnatk.zip|playch10.zip" crc="1f6596b2" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_rygar.zip|playch10.zip" crc="aa2e54bc" name="ry-u1" offset="0x0" length="0x10000"/>
+        <part zip="pc_rygar.zip|playch10.zip" crc="80cb158b" name="ry-u2" offset="0x0" length="0x10000"/>
+        <part zip="pc_rygar.zip|playch10.zip" crc="7149071b" name="ry-u4" offset="0x0" length="0x2000"/>
+        <part zip="pc_rygar.zip|playch10.zip" crc="b69309ab" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_sjetm.zip|playch10.zip" crc="8111ba08" name="lj-u1" offset="0x0" length="0x40000"/>
+        <part zip="pc_sjetm.zip|playch10.zip" crc="273d8e75" name="lj-u3" offset="0x0" length="0x2000"/>
+        <part zip="pc_sjetm.zip|playch10.zip" crc="f3ae712a" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_suprc.zip|playch10.zip" crc="c7fbecc3" name="ue-u5" offset="0x0" length="0x20000"/>
+        <part zip="pc_suprc.zip|playch10.zip" crc="153295c1" name="ue-u1" offset="0x0" length="0x20000"/>
+        <part zip="pc_suprc.zip|playch10.zip" crc="a30ca248" name="ue-u3" offset="0x0" length="0x2000"/>
+        <part zip="pc_suprc.zip|playch10.zip" crc="d477095e" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_smb.zip|playch10.zip" crc="5cf548d3" name="u1sm" offset="0x0" length="0x8000"/>
+        <part zip="pc_smb.zip|playch10.zip" crc="867b51ad" name="u2sm" offset="0x0" length="0x2000"/>
+        <part zip="pc_smb.zip|playch10.zip" crc="4b5f717d" name="u3sm" offset="0x0" length="0x2000"/>
+        <part zip="pc_smb.zip|playch10.zip" crc="bd82d775" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_smb2.zip|playch10.zip" crc="07854b3f" name="mw-u5" offset="0x0" length="0x20000"/>
+        <part zip="pc_smb2.zip|playch10.zip" crc="f2ba1170" name="mw-u1" offset="0x0" length="0x20000"/>
+        <part zip="pc_smb2.zip|playch10.zip" crc="beaeb43a" name="mw-u3" offset="0x0" length="0x2000"/>
+        <part zip="pc_smb2.zip|playch10.zip" crc="372f4e84" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_smb3.zip|playch10.zip" crc="590b4d7c" name="u4um" offset="0x0" length="0x20000"/>
+        <part zip="pc_smb3.zip|playch10.zip" crc="bce25425" name="u5um" offset="0x0" length="0x20000"/>
+        <part zip="pc_smb3.zip|playch10.zip" crc="c2928c49" name="u1um" offset="0x0" length="0x20000"/>
+        <part zip="pc_smb3.zip|playch10.zip" crc="45e92f7f" name="u3um" offset="0x0" length="0x2000"/>
+        <part zip="pc_smb3.zip|playch10.zip" crc="e48f4945" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_tbowl.zip|playch10.zip" crc="4f0c69be" name="tw-u4" offset="0x0" length="0x20000"/>
+        <part zip="pc_tbowl.zip|playch10.zip" crc="44b078ef" name="tw-u1" offset="0x0" length="0x20000"/>
+        <part zip="pc_tbowl.zip|playch10.zip" crc="162aa313" name="tw-u2" offset="0x0" length="0x2000"/>
+        <part zip="pc_tbowl.zip|playch10.zip" crc="18b2d1d3" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_tenis.zip|playch10.zip" crc="8b2e3e81" name="te-u1" offset="0x0" length="0x4000"/>
+        <part zip="pc_tenis.zip|playch10.zip" crc="8b2e3e81" name="te-u1" offset="0x0" length="0x4000"/>
+        <part zip="pc_tenis.zip|playch10.zip" crc="3a34c45b" name="te-u2" offset="0x0" length="0x2000"/>
+        <part zip="pc_tenis.zip|playch10.zip" crc="6928e920" name="te-u3" offset="0x0" length="0x2000"/>
+        <part zip="pc_tenis.zip|playch10.zip" crc="bcc9a48e" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_goons.zip|playch10.zip" crc="efeb0c34" name="gn-u1" offset="0x0" length="0x8000"/>
+        <part zip="pc_goons.zip|playch10.zip" crc="0f9c7f49" name="gn-u2" offset="0x0" length="0x4000"/>
+        <part zip="pc_goons.zip|playch10.zip" crc="33adedd2" name="gn-u3" offset="0x0" length="0x2000"/>
+        <part zip="pc_goons.zip|playch10.zip" crc="cdd62d08" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_ttoon.zip|playch10.zip" crc="9cb55b96" name="tt-prg.u5" offset="0x0" length="0x20000"/>
+        <part zip="pc_ttoon.zip|playch10.zip" crc="a024ae14" name="tt-chr.u1" offset="0x0" length="0x20000"/>
+        <part zip="pc_ttoon.zip|playch10.zip" crc="d2764d91" name="tt-gm2.u3" offset="0x0" length="0x2000"/>
+        <part zip="pc_ttoon.zip|playch10.zip" crc="b69309ab" name="security.u6" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_tmnt.zip|playch10.zip" crc="0ccd28d5" name="u4u2" offset="0x0" length="0x20000"/>
+        <part zip="pc_tmnt.zip|playch10.zip" crc="91f01f53" name="u1u2" offset="0x0" length="0x20000"/>
+        <part zip="pc_tmnt.zip|playch10.zip" crc="bdce58c0" name="u2u2" offset="0x0" length="0x2000"/>
+        <part zip="pc_tmnt.zip|playch10.zip" crc="f5a38e98" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_tmnt2.zip|playch10.zip" crc="717e1c46" name="2n-u5" offset="0x0" length="0x40000"/>
+        <part zip="pc_tmnt2.zip|playch10.zip" crc="0dbc575f" name="2n-u1" offset="0x0" length="0x40000"/>
+        <part zip="pc_tmnt2.zip|playch10.zip" crc="65298370" name="2n-u3" offset="0x0" length="0x2000"/>
+        <part zip="pc_tmnt2.zip|playch10.zip" crc="237e8519" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_tkfld.zip|playch10.zip" crc="d7961e01" name="u2tr" offset="0x0" length="0x8000"/>
+        <part zip="pc_tkfld.zip|playch10.zip" crc="03bfbc4b" name="u3tr" offset="0x0" length="0x8000"/>
+        <part zip="pc_tkfld.zip|playch10.zip" crc="70184fd7" name="u4tr" offset="0x0" length="0x2000"/>
+        <part zip="pc_tkfld.zip|playch10.zip" crc="1e2e7f1e" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_trjan.zip|playch10.zip" crc="335c0e62" name="tj-u1" offset="0x0" length="0x10000"/>
+        <part zip="pc_trjan.zip|playch10.zip" crc="c0ddc79e" name="tj-u2" offset="0x0" length="0x10000"/>
+        <part zip="pc_trjan.zip|playch10.zip" crc="10835e1d" name="tj-u4" offset="0x0" length="0x2000"/>
+        <part zip="pc_trjan.zip|playch10.zip" crc="14df772f" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_ftqst.zip|playch10.zip" crc="953a3eaf" name="eq-u4" offset="0x0" length="0x20000"/>
+        <part zip="pc_ftqst.zip|playch10.zip" crc="0ca17ab5" name="eq-u1" offset="0x0" length="0x20000"/>
+        <part zip="pc_ftqst.zip|playch10.zip" crc="85326040" name="eq-u2" offset="0x0" length="0x2000"/>
+        <part zip="pc_ftqst.zip|playch10.zip" crc="1c601cd7" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_vball.zip|playch10.zip" crc="35226b99" name="vb-u1" offset="0x0" length="0x8000"/>
+        <part zip="pc_vball.zip|playch10.zip" crc="2415dce2" name="vb-u2" offset="0x0" length="0x2000"/>
+        <part zip="pc_vball.zip|playch10.zip" crc="9104354e" name="vb-u3" offset="0x0" length="0x2000"/>
+        <part zip="pc_vball.zip|playch10.zip" crc="f701863f" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_wgnmn.zip|playch10.zip" crc="389960db" name="wg-u1" offset="0x0" length="0x4000"/>
+        <part zip="pc_wgnmn.zip|playch10.zip" crc="389960db" name="wg-u1" offset="0x0" length="0x4000"/>
+        <part zip="pc_wgnmn.zip|playch10.zip" crc="a5e04856" name="wg-u2" offset="0x0" length="0x2000"/>
+        <part zip="pc_wgnmn.zip|playch10.zip" crc="da08afe5" name="wg-u3" offset="0x0" length="0x2000"/>
+        <part zip="pc_wgnmn.zip|playch10.zip" crc="def015a3" name="security.prm" offset="0x0" length="0x10"/>
+        <part repeat="0xFF0">00</part>
+        <part zip="pc_ynoid.zip|playch10.zip" crc="4affeee7" name="yc-u4" offset="0x0" length="0x20000"/>
+        <part zip="pc_ynoid.zip|playch10.zip" crc="868f7343" name="yc-u1" offset="0x0" length="0x20000"/>
+        <part zip="pc_ynoid.zip|playch10.zip" crc="0449805c" name="yc-u2" offset="0x0" length="0x2000"/>
+        <part zip="pc_ynoid.zip|playch10.zip" crc="8c376465" name="security.prm" offset="0x0" length="0x10"/>
+    </rom>
+
+    <!-- Index 4: NVRAM -->
+    <nvram index="4" size="8192"/>
+    <remark>PlayChoice-10: 1942 (PlayChoice-10), Balloon Fight (PlayChoice-10), Baseball (PlayChoice-10), Baseball Stars: Be a Champ! (PlayChoice-10), Bases Loaded (Prototype, PlayChoice-10), Captain Sky Hawk (PlayChoice-10), Castlevania (PlayChoice-10), Chip'n Dale: Rescue Rangers (PlayChoice-10), Contra (PlayChoice-10), Double Dragon (PlayChoice-10), Double Dribble (PlayChoice-10), Dr. Mario (PlayChoice-10), Duck Hunt (PlayChoice-10), Excitebike (PlayChoice-10), Gauntlet (PlayChoice-10), Golf (PlayChoice-10), Gradius (PlayChoice-10), Hogan's Alley (PlayChoice-10), Kung Fu (PlayChoice-10), Mario Bros. (PlayChoice-10), Mario's Open Golf (PlayChoice-10), Mega Man III (PlayChoice-10), Metroid (PlayChoice-10), Ninja Gaiden (PlayChoice-10), Ninja Gaiden Episode II: The Dark Sword of Chaos (PlayChoice-10), Ninja Gaiden Episode III: The Ancient Ship of Doom (PlayChoice-10), Nintendo World Cup (PlayChoice-10), PinBot (PlayChoice-10), Power Blade (PlayChoice-10), Pro Wrestling (PlayChoice-10), Mike Tyson's Punch-Out!! (PlayChoice-10), R.C. Pro-Am (PlayChoice-10), Rad Racer (PlayChoice-10), Rad Racer II (PlayChoice-10), Rockin' Kats (PlayChoice-10), Rush'n Attack (PlayChoice-10), Rygar (PlayChoice-10), Solar Jetman (PlayChoice-10), Super C (PlayChoice-10), Super Mario Bros. (PlayChoice-10), Super Mario Bros. 2 (PlayChoice-10), Super Mario Bros. 3 (PlayChoice-10), Tecmo Bowl (PlayChoice-10), Tennis (PlayChoice-10), The Goonies (PlayChoice-10), Tiny Toon Adventures (prototype) (PlayChoice-10), Teenage Mutant Ninja Turtles (PlayChoice-10), Teenage Mutant Ninja Turtles II: The Arcade Game (PlayChoice-10), Track & Field (PlayChoice-10), Trojan (PlayChoice-10), Uncle Fester's Quest: The Addams Family (PlayChoice-10), Volley Ball (PlayChoice-10), Wild Gunman (PlayChoice-10), Yo! Noid (PlayChoice-10)</remark>
+    <mratimestamp>20261030000000</mratimestamp>
+</misterromdescription>
